@@ -72,7 +72,7 @@ export function PatientRegistration({ doctors, onSuccess, onBack }) {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-transparent flex items-center justify-center p-4">
             <div className="max-w-lg w-full bg-white rounded-2xl shadow-xl p-8">
                 {/* Back Button */}
                 <button
@@ -218,8 +218,8 @@ export function PatientRegistration({ doctors, onSuccess, onBack }) {
                         type="submit"
                         disabled={isLoading}
                         className={`w-full py-3 px-6 rounded-lg font-semibold text-lg transition-all ${isLoading
-                                ? 'bg-gray-400 cursor-not-allowed'
-                                : 'bg-blue-600 hover:bg-blue-700 text-white shadow-md hover:shadow-lg'
+                            ? 'bg-gray-400 cursor-not-allowed'
+                            : 'bg-blue-600 hover:bg-blue-700 text-white shadow-md hover:shadow-lg'
                             }`}
                     >
                         {isLoading ? 'Creating Account...' : 'Create Account'}

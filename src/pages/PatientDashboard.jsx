@@ -36,9 +36,11 @@ export function PatientDashboard({ patientName, assignedDoctor, onUploadXRay, on
         crp: '',
         plateletCount: ''
     });
+    const [symptomsSubmitted, setSymptomsSubmitted] = useState(false);
 
     const handleSymptomChange = (field, value) => {
         setSymptoms(prev => ({ ...prev, [field]: value }));
+        setSymptomsSubmitted(false); // Reset submitted status when symptoms change
     };
 
     /**
@@ -98,7 +100,7 @@ export function PatientDashboard({ patientName, assignedDoctor, onUploadXRay, on
     };
 
     return (
-        <div className="min-h-screen bg-gray-50">
+        <div className="min-h-screen bg-transparent">
             {/* Header */}
             <header className="bg-white shadow-sm">
                 <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -198,10 +200,24 @@ export function PatientDashboard({ patientName, assignedDoctor, onUploadXRay, on
 
                 {/* Additional Patient Symptoms Section */}
                 <div className="bg-white rounded-xl shadow-sm p-8 mt-8">
-                    <h2 className="text-xl font-semibold text-gray-900 mb-2">Additional Patient Symptoms (Optional)</h2>
-                    <p className="text-gray-600 mb-6">
-                        Provide additional clinical details to support pneumonia analysis
-                    </p>
+                    <div className="flex items-start justify-between mb-2">
+                        <div>
+                            <h2 className="text-xl font-semibold text-gray-900">Additional Patient Symptoms (Optional)</h2>
+                            <p className="text-gray-600 mt-2">
+                                Provide additional clinical details to support pneumonia analysis
+                            </p>
+                        </div>
+                        <button
+                            onClick={() => setSymptomsSubmitted(true)}
+                            disabled={symptomsSubmitted}
+                            className={`px-6 py-2 rounded-lg font-medium transition-all duration-200 flex-shrink-0 ${symptomsSubmitted
+                                ? 'bg-green-100 text-green-700 cursor-default'
+                                : 'bg-blue-600 text-white hover:bg-blue-700'
+                                }`}
+                        >
+                            {symptomsSubmitted ? '✓ Symptoms Saved' : 'Submit Symptoms'}
+                        </button>
+                    </div>
 
                     <div className="space-y-6">
                         {/* Fever */}

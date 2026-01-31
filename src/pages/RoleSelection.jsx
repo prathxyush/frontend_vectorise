@@ -32,7 +32,7 @@ export function RoleSelection({ onContinue }) {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-transparent flex items-center justify-center p-4">
             <div className="max-w-4xl w-full">
                 {/* Header */}
                 <div className="text-center mb-12">
@@ -50,8 +50,8 @@ export function RoleSelection({ onContinue }) {
                     <button
                         onClick={() => handleRoleClick('doctor')}
                         className={`p-8 rounded-2xl border-2 transition-all duration-200 text-left ${selectedRole === 'doctor'
-                                ? 'border-blue-500 bg-blue-50 shadow-lg'
-                                : 'border-gray-200 bg-white hover:border-blue-300 hover:shadow-md'
+                            ? 'border-blue-500 bg-blue-50 shadow-lg'
+                            : 'border-gray-200 bg-white hover:border-blue-300 hover:shadow-md'
                             }`}
                     >
                         <div className="text-5xl mb-4">👨‍⚕️</div>
@@ -67,8 +67,8 @@ export function RoleSelection({ onContinue }) {
                     <button
                         onClick={() => handleRoleClick('patient')}
                         className={`p-8 rounded-2xl border-2 transition-all duration-200 text-left ${selectedRole === 'patient'
-                                ? 'border-blue-500 bg-blue-50 shadow-lg'
-                                : 'border-gray-200 bg-white hover:border-blue-300 hover:shadow-md'
+                            ? 'border-blue-500 bg-blue-50 shadow-lg'
+                            : 'border-gray-200 bg-white hover:border-blue-300 hover:shadow-md'
                             }`}
                     >
                         <div className="text-5xl mb-4">🩺</div>
@@ -87,8 +87,8 @@ export function RoleSelection({ onContinue }) {
                         onClick={handleContinue}
                         disabled={!selectedRole}
                         className={`px-8 py-3 rounded-lg font-semibold text-lg transition-all duration-200 ${selectedRole
-                                ? 'bg-blue-600 text-white hover:bg-blue-700 shadow-md hover:shadow-lg'
-                                : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                            ? 'bg-blue-600 text-white hover:bg-blue-700 shadow-md hover:shadow-lg'
+                            : 'bg-gray-300 text-gray-500 cursor-not-allowed'
                             }`}
                     >
                         Continue

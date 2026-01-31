@@ -18,6 +18,7 @@ import { PatientDashboard } from './pages/PatientDashboard';
 import { DoctorResults } from './pages/DoctorResults';
 import { PatientResults } from './pages/PatientResults';
 import { AIReviewInProgress } from './pages/AIReviewInProgress';
+import DotGrid from './components/DotGrid';
 
 // Mock data for doctors list (used in patient registration)
 // TODO: Replace with API call to fetchDoctorsList()
@@ -296,6 +297,29 @@ export default function App() {
 
     return (
         <>
+            {/* Background-only visual enhancement */}
+            {/* Does not affect UI, layout, or functionality */}
+            <div style={{
+                position: 'fixed',
+                top: 0,
+                left: 0,
+                width: '100vw',
+                height: '100vh',
+                zIndex: -1,
+                pointerEvents: 'none'
+            }}>
+                <DotGrid
+                    dotSize={5}
+                    gap={15}
+                    baseColor="#f0efef"
+                    activeColor="#8f7eec"
+                    proximity={120}
+                    shockRadius={250}
+                    shockStrength={5}
+                    resistance={750}
+                    returnDuration={1.5}
+                />
+            </div>
             {/* Role Selection - Initial screen */}
             {currentScreen === 'role-selection' && (
                 <RoleSelection onContinue={handleRoleSelection} />

@@ -18,7 +18,7 @@ export function AuthenticationChoice({ role, onRegister, onLogin, onBack }) {
     const roleLabel = role === 'doctor' ? 'Doctor' : 'Patient';
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-transparent flex items-center justify-center p-4">
             <div className="max-w-md w-full">
                 {/* Back Button */}
                 <button

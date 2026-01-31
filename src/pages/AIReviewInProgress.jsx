@@ -64,7 +64,7 @@ export function AIReviewInProgress({ onAnalysisComplete }) {
     }, [onAnalysisComplete]);
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-transparent flex items-center justify-center p-4">
             <div className="max-w-md w-full bg-white rounded-2xl shadow-xl p-8 text-center">
                 {/* AI Icon with animation */}
                 <div className="mb-8">
@@ -106,10 +106,10 @@ export function AIReviewInProgress({ onAnalysisComplete }) {
                         <div
                             key={index}
                             className={`flex items-center text-sm ${index < currentStep
-                                    ? 'text-green-600'
-                                    : index === currentStep
-                                        ? 'text-blue-600 font-medium'
-                                        : 'text-gray-400'
+                                ? 'text-green-600'
+                                : index === currentStep
+                                    ? 'text-blue-600 font-medium'
+                                    : 'text-gray-400'
                                 }`}
                         >
                             <span className="mr-2">

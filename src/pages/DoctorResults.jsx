@@ -47,7 +47,7 @@ export function DoctorResults({ caseData, doctorName, onMarkReviewed, onBack }) 
     };
 
     return (
-        <div className="min-h-screen bg-gray-50">
+        <div className="min-h-screen bg-transparent">
             {/* Header */}
             <header className="bg-white shadow-sm">
                 <div className="max-w-7xl mx-auto px-4 py-4">
